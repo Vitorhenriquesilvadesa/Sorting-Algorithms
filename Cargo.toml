@@ -1,0 +1,9 @@
+[package]
+name = "key_sort"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+ahash = "0.8.12"
+bytemuck = "1.23.1"
+rand = "0.9.2"
